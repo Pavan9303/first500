@@ -1,0 +1,44 @@
+# Environment variables
+.env
+
+# Virtual environment
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Storage directories (uploaded documents and vector database)
+storage/uploads/*
+storage/faiss_index/*
+
+# Keep directory structure but ignore contents
+!storage/uploads/.gitkeep
+!storage/faiss_index/.gitkeep
+
+# Logs
+*.log
+server.log
+
+# Test files
+test_*.py
+test_*.txt
+test_*.pdf
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+tmp*/
+*.tmp
